@@ -9,5 +9,5 @@ Please contact us via Email or visit our websites for more information. Since th
 * Kasabeh Restaurant Accounting Software: [https://kasabeh.org/resIntro.html](https://kasabeh.org/resIntro.html)
 * [http://opensource.kasabeh.org](http://opensource.kasabeh.org)
 * [https://kasabeh.org](https://kasabeh.org)
-* Kasabeh Pocket Accounting, our Android accounting app: [http://mobile.kasabeh.org](http://mobile.kasabeh.org) (
+* Kasabeh Pocket Accounting, our Android accounting app: [http://mobile.kasabeh.org](http://mobile.kasabeh.org)
 * Kasabeh Pocket Accounting on the CafeBazaar Iranian Android market: https://cafebazaar.ir/app/ilia.anrdAcunt.ui?l=en
